@@ -166,7 +166,7 @@ Simply open **index.html** in your preferred web browser.
 
 ---
 
-# 👨‍💻 Author
+# Author
 
 **p. Saisri Rao**
 
